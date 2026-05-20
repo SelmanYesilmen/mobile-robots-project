@@ -1,0 +1,7 @@
+# Calisma ortami: Python 3.8
+# Uretim bagimlilik
+numpy>=1.21,<2.0
+matplotlib>=3.5,<4.0
+
+# Test bagimliligi
+pytest>=7.0
